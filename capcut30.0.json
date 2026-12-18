@@ -2,11 +2,11 @@
   {
     "appName": "CapCut",
     "packageName": "com.lemon.lvoverseas",
-    "versionCode": 18800201,
+    "versionCode": 18800200,
     "updateUrl": "https://t.me/+FEtSTLwJlPgyZWI1",
     "title": "Update Required CapCut CC 💎",
     "description": "We have released a brand new update for CapCut with exclusive premium features and bug fixes. You can update directly without losing any of your saved projects—no need to uninstall the old version!",
-    "isForce": true,
+    "isForce": false,
     "isExpired": false,
     "expiryDate": "2030-12-31",
     "closeButtonText": "Cancel",
